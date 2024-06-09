@@ -1,6 +1,6 @@
-# Accueil de Spazialauncher
+# Accueil de Spazia-Launcher
 
-Bienvenue sur le wiki de Spazialauncher! Ce guide vous aidera à télécharger, installer et utiliser Spazialauncher sur votre PC.
+Bienvenue sur le wiki de Spazia-Launcher! Ce guide vous aidera à télécharger, installer et utiliser Spazia-Launcher sur votre PC.
 
 ## Sommaire
 - [Introduction](#introduction)
